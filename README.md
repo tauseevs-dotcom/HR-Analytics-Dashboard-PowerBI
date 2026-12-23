@@ -104,3 +104,16 @@ Employee attrition varies across different education fields and years of experie
 Project Outcome
 
 This project demonstrates how Power BI can transform raw HR data into meaningful business insights. It provides an interactive way to monitor employee attrition, understand workforce patterns, and support data-driven HR decisions.
+
+
+## 📁 Project Structure
+
+```text
+HR-Analytics-Dashboard/
+│
+├── README.md
+├── HR_Analytics_Dashboard.pbix
+├── HR_Analytics_Dashboard.png
+│
+└── Dataset/
+    └── HR_Analytics_Data.xlsx
